@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Code With Shubhankar</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <h1>General Knowledge Quiz</h1>
+    <form>
+        <div class="question">
+            <p>Q1. What does HTML stand for?</p>
+            <input type="radio" name="q1" id="q1a"> <label for="q1a">Hyper Text Markup Language</label><br>
+            <input type="radio" name="q1" id="q1b"> <label for="q1b">High Tech Modern Language</label><br>
+            <input type="radio" name="q1" id="q1c"> <label for="q1c">Hyper Transfer Markup Language</label><br>
+            <input type="radio" name="q1" id="q1d"> <label for="q1d">Home Tool Markup Language</label>
+        </div>
+        <div class="question">
+            <p>Q2. Which planet is known as the Red Planet?</p>
+            <input type="radio" name="q2" id="q2a"> <label for="q2a">Jupiter</label><br>
+            <input type="radio" name="q2" id="q2b"> <label for="q2b">Venus</label><br>
+            <input type="radio" name="q2" id="q2c"> <label for="q2c">Mars</label><br>
+            <input type="radio" name="q2" id="q2d"> <label for="q2d">Saturn</label>
+        </div>
+        <div class="question">
+            <p>Q3. What does CSS stand for?</p>
+            <input type="radio" name="q3" id="q3a"> <label for="q3a">Computer Style Sheets</label><br>
+            <input type="radio" name="q3" id="q3b"> <label for="q3b">Cascading Style Sheets</label><br>
+            <input type="radio" name="q3" id="q3c"> <label for="q3c">Creative Style System</label><br>
+            <input type="radio" name="q3" id="q3d"> <label for="q3d">Coded Style Syntax</label>
+        </div>
+        <div class="question">
+            <p>Q4. Who invented the World Wide Web?</p>
+            <input type="radio" name="q4" id="q4a"> <label for="q4a">Bill Gates</label><br>
+            <input type="radio" name="q4" id="q4b"> <label for="q4b">Elon Musk</label><br>
+            <input type="radio" name="q4" id="q4c"> <label for="q4c">Tim Berners-Lee</label><br>
+            <input type="radio" name="q4" id="q4d"> <label for="q4d">Mark Zuckerberg</label>
+        </div>
+        <div class="question">
+            <p>Q5. Which tag is used to add a link in HTML?</p>
+            <input type="radio" name="q5" id="q5a"> <label for="q5a">&lt;link&gt;</label><br>
+            <input type="radio" name="q5" id="q5b"> <label for="q5b">&lt;url&gt;</label><br>
+            <input type="radio" name="q5" id="q5c"> <label for="q5c">&lt;href&gt;</label><br>
+            <input type="radio" name="q5" id="q5d"> <label for="q5d">&lt;a&gt;</label>
+        </div>
+        <button type="button" onclick="checkScore()">Submit Quiz</button>
+    </form>
+    <div id="result"></div>
+    <script src="quiz.js"></script>
+</body>
+</html>
